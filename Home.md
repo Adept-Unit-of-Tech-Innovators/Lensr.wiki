@@ -21,4 +21,4 @@ There are over 11 (12 to be exact) different types of objects you can play aroun
     * Brickwall Filter
     * Light Sensor
 
-Having trouble rescaling objects? Don't know how to place a new object? Oh, you didn't know that you can duplicate the object? Refer to the [User Controls](link here)
+Having trouble rescaling objects? Don't know how to place a new object? Oh, you didn't know that you can duplicate an object? Refer to our [User Controls](link here) page to learn all tips and tricks to improve your Lensr™ usage skills.
