@@ -5,18 +5,18 @@ Lensr is a Java-based project that utilizes the JavaFX library for its graphical
 There are over 11 (more precisely 12) different types of objects you can play around with.
 * Mirrors (links)
     * Line Mirror
-** Arc Mirror
-** Ellipse Mirror
-** Funny Mirror (it's hilarious 😂😂)
+    * Arc Mirror
+    * Ellipse Mirror
+    * Funny Mirror (it's hilarious 😂😂)
 * Glass objects
-* * Spherical lens
-* * Prism
+    * Spherical lens
+    * Prism
 * Light sources
-* * Ray Source
-* * Beam Source
-* * Point Source
+    * Ray Source
+    * Beam Source
+    * Point Source
 * Other
-* * Light Eater 🤤
-* * Gaussian Filter
-* * Brickwall Filter
-* * Light Sensor
+    * Light Eater 🤤
+    * Gaussian Filter
+    * Brickwall Filter
+    * Light Sensor
