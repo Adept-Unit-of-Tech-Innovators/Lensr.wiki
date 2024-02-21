@@ -3,7 +3,7 @@
 Lensr is a Java-based project that utilizes the JavaFX library for its graphical user interface. It's an optics simulator.
 
 There are over 11 (12 to be exact) different types of objects you can play around with.
-* Mirrors (links)
+* [Mirrors](https://github.com/Adept-Unit-of-Tech-Innovators/Lensr/wiki/Mirrors)
     * Line Mirror
     * Arc Mirror
     * Ellipse Mirror
