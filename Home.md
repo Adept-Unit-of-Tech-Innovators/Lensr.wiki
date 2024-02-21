@@ -20,3 +20,5 @@ There are over 11 (12 to be exact) different types of objects you can play aroun
     * Gaussian Filter
     * Brickwall Filter
     * Light Sensor
+
+Having trouble rescaling objects? Don't know how to place a new object? Oh, you didn't know that you can duplicate the object? Refer to the [User Controls](https://astrobin.com/users/A.W.A)
