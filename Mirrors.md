@@ -9,6 +9,8 @@ It can be used to redirect incoming rays without disturbing their relative angle
 This mirror is a circular arc. It's defined by a starting point, an ending point, and a third point which defines curvature. The arc always intersects the third point.
 
 Given a low enough curvature, this mirror can be used to focus a beam of light hitting its concave side. This property along with a single Line Mirror can be used to approximate a Newtonian reflector.
+
+![Arc Mirror Preview Image](NO IMAGE FOR NOW (Do the Newtonian Thing))
 # Ellipse Mirror
 
 A single ray can be placed inside of this mirror for an interesting visual effect.
