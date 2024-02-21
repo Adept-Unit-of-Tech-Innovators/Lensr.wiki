@@ -1,10 +1,10 @@
-Mirrors in Lensr™ are objects that reflect light. The reflections are always perfectly specular. They have a single controllable parameter: reflectivity. It defines the percentage of light reflected (more precisely it reduces the brightness of the reflected ray).
+Mirrors in Lensr™ are objects that reflect light. The reflections are always perfectly specular. They have a single controllable parameter: reflectivity. It defines the percentage of light reflected (more precisely it reduces the brightness of the reflected ray). They reflect all rays at the same angle, no matter the wavelength.
 # Line Mirror
 The simplest mirror of them all. It's defined by a starting point and an ending point.
 
 It can be used to redirect incoming rays without disturbing their relative angles. (Please confirm that what I wrote here makes sense)
 
-![Line Mirror Preview Image](https://ibb.co/yRrbsNC)
+![Line Mirror Preview Image](https://i.ibb.co/3snLhTb/Line-Mirror.png)
 # Arc Mirror
 This mirror is a circular arc. It's defined by a starting point, an ending point, and a third point which defines curvature. The arc always intersects the third point.
 
