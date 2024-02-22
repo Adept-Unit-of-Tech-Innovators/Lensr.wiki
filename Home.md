@@ -8,17 +8,17 @@ There are over 11 (12 to be exact) different types of objects you can play aroun
     * Arc Mirror
     * Ellipse Mirror
     * Funny Mirror (it's hilarious 😂😂)
-* Glass objects
+* [Glass objects](https://github.com/Adept-Unit-of-Tech-Innovators/Lensr/wiki/Glass-objects)
     * Spherical lens
     * Prism
-* Light sources
+* [Light sources](https://github.com/Adept-Unit-of-Tech-Innovators/Lensr/wiki/Light-Sources)
     * Ray Source
     * Beam Source
     * Point Source
-* Other
+* [Other](https://github.com/Adept-Unit-of-Tech-Innovators/Lensr/wiki/Miscellaneous-objects)
     * Light Eater 🤤
     * Gaussian Filter
     * Brickwall Filter
     * Light Sensor
 
-Having trouble rescaling objects? Don't know how to place a new object? Oh, you didn't know that you can duplicate an object? Refer to our [User Controls](link here) page to learn all tips and tricks to improve your Lensr™ usage skills.
+Having trouble rescaling objects? Don't know how to place a new object? Oh, you didn't know that you can duplicate an object? Refer to our [User Controls](https://github.com/Adept-Unit-of-Tech-Innovators/Lensr/wiki/User-Controls) page to learn all tips and tricks to improve your Lensr™ usage skills.
