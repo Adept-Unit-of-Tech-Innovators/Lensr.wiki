@@ -18,5 +18,14 @@ To exit the edit mode of an object, press ENTER or ESC. Alternatively you can si
 ## Moving objects
 In Lensr you have two options of moving your object: by dragging around the BLUE (?) edit point or pressing the arrow keys on your keyboard. Each arrow key corresponds to the direction the object you're editing will move in. Each key press will move the object by 10px in that direction. Holding SHIFT decreases that distance to 1px.
 
+## Duplicating objects
+You can duplicate the selected object by pressing Crtl + D. Duplicating an object spawns it's copy 10px towards the bottom left corner.
+
+## Deleting objects
+Deleting the selected object is as simple as pressing the red "Delete" button. Alternatively you can press the delete key.
+
 ## Undo/redo
 If you'd like to revert a change you've made, you can do just that by hitting Crtl + Z. You can also redo with Crtl + Y. Lensr will remember up to 1000 previous states of your project.
+
+# Saving your projects
+Ever wanted to share your Lensr project to your friend? Perhaps you're a teacher and you want to share your triplet lens design built in Lensr to your students as a part of a fun and interactive class? Well you're in luck! Saving and loading your projects is very easy in our app. All that's needed is pressing Crtl + S. This brings up a a file explorer window. You can pick the location and the name of the save file. 
