@@ -28,4 +28,7 @@ Deleting the selected object is as simple as pressing the red "Delete" button. A
 If you'd like to revert a change you've made, you can do just that by hitting Crtl + Z. You can also redo with Crtl + Y. Lensr will remember up to 1000 previous states of your project.
 
 # Saving your projects
-Ever wanted to share your Lensr project to your friend? Perhaps you're a teacher and you want to share your triplet lens design built in Lensr to your students as a part of a fun and interactive class? Well you're in luck! Saving and loading your projects is very easy in our app. All that's needed is pressing Crtl + S. This brings up a a file explorer window. You can pick the location and the name of the save file. 
+Ever wanted to share your Lensr project to your friend? Perhaps you're a teacher and you want to share your triplet lens design built in Lensr to your students as a part of a fun and interactive class? Well you're in luck! Saving and loading your projects is very easy in our app. All that's needed is pressing Crtl + S. This brings up a a file explorer window. You can pick the location and the name of the save file. The save file is a .ser file that stores position, size, rotation and parameters of all the objects in your project. You can share this file to others via your preferred file transportation method.
+
+Loading your saved is equally simple. You need to press Crtl + O which also opens a file explorer window. You need to locate your .ser save file and open it. CAREFUL! Loading your project will delete all object currently on the scene and replace them with the objects from the loaded file. Make sure to save your current project before loading another.
+
