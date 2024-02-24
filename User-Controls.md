@@ -10,5 +10,13 @@ Objects can be placed in the scene by pressing specific keys on the keyboard whi
 
 To enter the edit mode, press the **E** key. Once in edit mode, pressing any of the above keys will allow you to place the corresponding object at the current mouse position.  
 # Editing Objects
-Once an object is placed, it can be edited by clicking on it. This will open the object's edit mode. In this mode, you can modify the object's properties and position or rotation. For instance, when a beam light source object is in edit mode, you can adjust its wavelength and brightness or move it around. Similarly, for a LineMirror or EllipseMirror, you can adjust its reflectivity or its position and size. To exit the edit mode of an object, simply click anywhere outside the object.
+## Basics
+Once an object is placed, it can be edited by clicking on it. This will open the object's edit mode. In this mode, you can modify the object's properties, position and size. For instance, when a beam light source object is in edit mode, you can adjust its wavelength and brightness or move it around. Similarly, for every mirror you can adjust its reflectivity or its position and size.
 
+To exit the edit mode of an object, press ENTER or ESC. Alternatively you can simply click anywhere outside the object.
+
+## Moving objects
+In Lensr you have two options of moving your object: by dragging around the BLUE (?) edit point or pressing the arrow keys on your keyboard. Each arrow key corresponds to the direction the object you're editing will move in. Each key press will move the object by 10px in that direction. Holding SHIFT decreases that distance to 1px.
+
+## Undo/redo
+If you'd like to revert a change you've made, you can do just that by hitting Crtl + Z. You can also redo with Crtl + Y. Lensr will remember up to 1000 previous states of your project.
