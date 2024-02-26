@@ -1,12 +1,19 @@
 # Placing Objects
 Objects can be placed in the scene by pressing specific keys on the keyboard while in edit mode. The keys are mapped to different types of objects as follows:
 * Z - Line Mirror
+* A - Arc Mirror
 * X - Ellipse Mirror
-* X - Funny Mirror
-* B - Light Eater
+* V - Funny Mirror
+* L - Lens
+* P - Prism
+* C - Beam Source
+* J - Panel Source
+* G - Partial Point Source
+* H - Full Point Source
 * N - Gaussian Rolloff Filter
 * M - Brickwall Filter
-* C - Beam Source
+* K - Light Sensor
+* B - Light Eater
 
 To enter the edit mode, press the **E** key. Once in edit mode, pressing any of the above keys will allow you to place the corresponding object at the current mouse position.  
 # Editing Objects
