@@ -9,6 +9,9 @@ The Beam Source extends the functionality of the Ray Source by emitting multiple
 
 ![Beam Source Preview Image](https://i.ibb.co/XXKhZ42/Beam-Source.png)
 
-# Point Source
+# Full Point Source
 The Point Source represents a light source that emits rays uniformly in all directions from a single point in space. Unlike the Ray and Beam Sources, which emit directional light, the Point Source simulates omnidirectional light emission. Similarly to Beam Source, you can adjust the ray density.
+
+# Partial Point Source
+Just like Full Point Source expect it emits rays in a specified direction. You can adjust it's ray density, FOV and rotation.
 
