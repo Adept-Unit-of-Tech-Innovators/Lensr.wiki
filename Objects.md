@@ -1,3 +1,4 @@
+
 # Editable.class
 
 Plik EDITABLE.class definiuje interfejs Editable, który zawiera zestaw metod służących do edycji obiektów w aplikacji. Oto krótki opis każdej metody:
@@ -12,10 +13,11 @@ Plik EDITABLE.class definiuje interfejs Editable, który zawiera zestaw metod s�
 
 Ten interfejs jest używany do implementacji edytowalnych obiektów w aplikacji. Każda klasa, która chce być edytowalna, musi implementować ten interfejs i dostosować się do jego metod.
 
-# Beamsource.class
+# Light sources
 
-Plik BeamSource.class zawiera definicję klasy BeamSource, która reprezentuje źródło wiązki światła w aplikacji. Oto krótki opis klasy i jej metod:
-BeamSource
+## Beamsource.class
+
+Plik BeamSource.class zawiera definicję klasy BeamSource, która reprezentuje źródło pojedynczego promienia światła w aplikacji. Oto krótki opis klasy i jej metod:
 ### Pola:
 * **originRays**: Lista promieni pochodzących z źródła.
 * **objectEditPoints**: Lista punktów edycji obiektu.
@@ -43,8 +45,35 @@ BeamSource
 * **getHasBeenClicked()**: Zwraca wartość flagi informującej o kliknięciu na obiekt.
 * **intersectsMouseHitbox()**: Sprawdza, czy obiekt źródła światła przecina obszar kliknięty przez mysz.
 
-Ta klasa jest odpowiedzialna za zarządzanie źródłami światła w aplikacji i umożliwia ich tworzenie, edycję, usuwanie oraz manipulację nimi.
+Ta klasa jest odpowiedzialna za zarządzanie wiązkowymi źródłami światła w aplikacji i umożliwia ich tworzenie, edycję, usuwanie oraz manipulację nimi.
 
+## PanelSource.class
+### Pola:
+* **originRays**: Lista promieni pochodzących z źródła.
+* **objectEditPoints**: Lista punktów edycji obiektu.
+* **rotate**: Obiekt do rotacji źródła światła.
+* **group**: Grupa węzłów zawierających obiekt źródła i jego promienie.
+* **hasBeenClicked**: Flaga określająca, czy obiekt został kliknięty.
+* **isEdited**: Flaga określająca, czy obiekt jest edytowany.
+* **wavelength**: Długość fali światła emitowanego przez źródło.
+* **brightness**: Jasność emitowanego światła.
+
+Plik PanelSource.class zawiera definicję klasy PanelSource, która reprezentuje źródło wiązki światła, składającej się z większej ilości równoległych do siebie promieni. Oto krótki opis klasy i jej metod:
+
+# Ray.class
+
+Klasa Ray reprezentuje promień świetlny w aplikacji. Oto jej główne elementy:
+### Atrybuty:
+**brightness**: Jasność promienia, domyślnie ustawiona na 1.0.
+**wavelength**: Długość fali promienia.
+### Konstruktor:
+Inicjuje promień świetlny pomiędzy dwoma punktami (startX, startY) i (endX, endY). Ustawia również tryb mieszania kolorów na BlendMode.LIGHTEN, co oznacza, że promienie będą nakładane na siebie, dodając jasność.
+### Metody:
+* **setWavelength(double wavelength)**: Ustawia długość fali promienia i odpowiada za ustalenie koloru promienia na podstawie długości fali. Wykorzystuje algorytm przypisujący kolor w zależności od zakresu długości fali.
+* **setBrightness(double brightness)**: Ustawia jasność promienia. Modyfikuje przezroczystość koloru promienia na podstawie jasności.
+* **getMinimalDistanceToBounds(Bounds bounds)**: Oblicza minimalną odległość promienia od granic określonych przez obiekt Bounds, który definiuje prostokątny obszar w przestrzeni.
+
+Klasa Ray umożliwia tworzenie i manipulację promieniami świetlnymi w aplikacji, co jest kluczowe dla symulacji optyki i efektów świetlnych.
 
 # BrickwallFilter.class
 
@@ -296,17 +325,4 @@ Inicjuje graniastosłup trzema zestawami współrzędnych (x1, y1), (x2, y2) i (
 W sumie klasa ta zapewnia funkcjonalność tworzenia, edycji i interakcji z obiektami graniastosłupa w aplikacji. Użytkownicy mogą modyfikować kształt graniastosłupa, klikając na niego, a także kopiować lub usuwać go w razie potrzeby.
 
 
-# Ray.class
 
-Klasa Ray reprezentuje promień świetlny w aplikacji. Oto jej główne elementy:
-### Atrybuty:
-**brightness**: Jasność promienia, domyślnie ustawiona na 1.0.
-**wavelength**: Długość fali promienia.
-### Konstruktor:
-Inicjuje promień świetlny pomiędzy dwoma punktami (startX, startY) i (endX, endY). Ustawia również tryb mieszania kolorów na BlendMode.LIGHTEN, co oznacza, że promienie będą nakładane na siebie, dodając jasność.
-### Metody:
-* **setWavelength(double wavelength)**: Ustawia długość fali promienia i odpowiada za ustalenie koloru promienia na podstawie długości fali. Wykorzystuje algorytm przypisujący kolor w zależności od zakresu długości fali.
-* **setBrightness(double brightness)**: Ustawia jasność promienia. Modyfikuje przezroczystość koloru promienia na podstawie jasności.
-* **getMinimalDistanceToBounds(Bounds bounds)**: Oblicza minimalną odległość promienia od granic określonych przez obiekt Bounds, który definiuje prostokątny obszar w przestrzeni.
-
-Klasa Ray umożliwia tworzenie i manipulację promieniami świetlnymi w aplikacji, co jest kluczowe dla symulacji optyki i efektów świetlnych.
