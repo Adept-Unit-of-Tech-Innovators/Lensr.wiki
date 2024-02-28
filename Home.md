@@ -24,3 +24,5 @@ There are over 13 (14 to be exact) different types of objects you can play aroun
 
 Having trouble rescaling objects? Don't know how to place a new object? Wait, you didn't know that you can duplicate an object? 
 Refer to our [User Controls](https://github.com/Adept-Unit-of-Tech-Innovators/Lensr/wiki/User-Controls) page to learn all the tips and tricks to help you become a Lensr master.
+### Since You're already here, feel free to watch our short video introduction to Lensr!
+(Current version is too big 😔)
