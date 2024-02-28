@@ -16,7 +16,7 @@ Given a low enough curvature, this mirror can be used to focus a beam of light h
 # Ellipse Mirror
 This mirror is an ellipse, defined by 4 corners. It can reflect the rays from both inside and outside. If you placed a light source inside this mirror, it'd have an infinite amount of reflections. To prevent an infinite loop, Lensr limits the number of interactions for each ray to 5000.
 
-A single ray can be placed inside this mirror for an interesting visual effect, as shown by the red ray in the following image.
+A single ray can be placed inside this mirror for an interesting visual effect, as shown by the yellow ray in the following image.
 
 ![ellipse_mirror](https://github.com/Adept-Unit-of-Tech-Innovators/Lensr/assets/78926337/77018852-f611-47f7-97a5-207a2f331c40)
 
