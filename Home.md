@@ -14,11 +14,12 @@ There are over 10 (11 to be exact) different types of objects you can play aroun
 * [Light sources](https://github.com/Adept-Unit-of-Tech-Innovators/Lensr/wiki/Light-Sources)
     * Ray Source
     * Beam Source
-    * Point Source
+    * Full Point Source
+    * Partial Point Source 
 * [Other](https://github.com/Adept-Unit-of-Tech-Innovators/Lensr/wiki/Miscellaneous-objects)
     * Light Eater 🤤
     * Gaussian Filter
-    * Brickwall Filter
+    * Brickwall Filter 🧱
     * Light Sensor
 
 Having trouble rescaling objects? Don't know how to place a new object? Wait, you didn't know that you can duplicate an object? 
