@@ -29,8 +29,7 @@ You can scale object by dragging around the red edit points. The way you scale o
 * Line objects: the two edit points control the position of the two vertices that make up the line. You can hold Shift to make the line snap to the nearest angle that is a multiple of 45°. You can hold Alt to make the line expand both ways from the center point.
 * Arc: the two red edit points work the same as line except they control the start and end point of the arc. Additionally, there's a third edit point that controls that defines the curvature of the arc. The arc will always intersect all three edit point points.
 * Prism: the three edit points control the position of the three vertices that make up the triangle.
-* Lens: 
-// TODO: TODO
+* Lens: the four red edit points work similarly like in line objects. Apart from them, the other four green points control the rotation of the lens. By holding Shift the angle of rotation will snap to closest multiple of 45° and Alt, to the closest multiple of 90°. Lastly, there are two yellow edit points, one on each of the arc vertices. They adjust the curvature of corresponding arcs.
 * Other: Idk
 
 ## Moving objects
