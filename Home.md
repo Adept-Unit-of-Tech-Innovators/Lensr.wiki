@@ -3,6 +3,11 @@
 Lensr is a Java-based project that utilizes the JavaFX library for its graphical user interface. It's an optics simulator.
 
 There are over 13 (14 to be exact) different types of objects you can play around with.
+* [Light sources](https://github.com/Adept-Unit-of-Tech-Innovators/Lensr/wiki/Light-Sources)
+    * Ray Source
+    * Beam Source
+    * Full Point Source
+    * Partial Point Source 
 * [Mirrors](https://github.com/Adept-Unit-of-Tech-Innovators/Lensr/wiki/Mirrors)
     * Line Mirror
     * Arc Mirror
@@ -11,11 +16,6 @@ There are over 13 (14 to be exact) different types of objects you can play aroun
 * [Glass objects](https://github.com/Adept-Unit-of-Tech-Innovators/Lensr/wiki/Glass-objects)
     * Spherical lens
     * Prism
-* [Light sources](https://github.com/Adept-Unit-of-Tech-Innovators/Lensr/wiki/Light-Sources)
-    * Ray Source
-    * Beam Source
-    * Full Point Source
-    * Partial Point Source 
 * [Other](https://github.com/Adept-Unit-of-Tech-Innovators/Lensr/wiki/Miscellaneous-objects)
     * Light Eater 🤤
     * Gaussian Filter
